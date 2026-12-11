@@ -1,5 +1,7 @@
 # ECE 230L Final Project - Stopwatch and Timer
 
+Kaden Fong and Ethan Mix
+
 ## Lab Summary
 
 For our final project, we had to create a digital stopwatch and timer using Verilog on the Basys 3 board. We were able to reuse some of our code from Lab 11 since we already implemented a modulo 6 counter. We extended that counter to six bits so that the stopwatch could count from 0 to 59 before rolling back to 0.
